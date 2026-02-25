@@ -1,0 +1,90 @@
+<!-- MENU SUPERIOR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4 shadow-sm">
+  <span class="navbar-brand fw-semibold">Meu Sistema</span>
+
+  <div class="ms-auto d-flex align-items-center gap-3">
+    <!-- Email fixo -->
+    <span class="text-light small">
+      admin@sistema.com
+    </span>
+
+    <!-- Botão sair -->
+    <button class="btn btn-outline-danger btn-sm" (click)="logout()">
+      Sair
+    </button>
+  </div>
+</nav>
+
+<!-- CONTEÚDO -->
+<div class="container-fluid p-4">
+
+  <!-- Header -->
+  <div class="card shadow-sm border-0 mb-4">
+    <div class="card-body d-flex justify-content-between align-items-center">
+      <div>
+        <h4 class="mb-0">Dashboard</h4>
+        <small class="text-muted">Bem-vindo ao sistema</small>
+      </div>
+
+      <div class="text-end">
+        <div class="fw-semibold">Usuário logado:</div>
+        <div class="badge bg-primary fs-6">
+          admin@sistema.com
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cards -->
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="card shadow-sm border-0 h-100">
+        <div class="card-body">
+          <h5 class="card-title">📊 Resumo</h5>
+          <p class="text-muted mb-0">
+            Área para informações gerais do sistema.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow-sm border-0 h-100">
+        <div class="card-body">
+          <h5 class="card-title">👤 Perfil</h5>
+          <p class="text-muted mb-0">
+            Área futura para dados do usuário.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow-sm border-0 h-100">
+        <div class="card-body">
+          <h5 class="card-title">⚙️ Configurações</h5>
+          <p class="text-muted mb-0">
+            Configurações gerais do sistema.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Área principal -->
+  <div class="row mt-4">
+    <div class="col-12">
+      <div class="card shadow-sm border-0">
+        <div class="card-body">
+          <h5>📌 Área principal</h5>
+          <p class="text-muted mb-0">
+            Aqui você pode colocar tabelas, gráficos, formulários, etc.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
